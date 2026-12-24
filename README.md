@@ -2,16 +2,20 @@
 
 **AI Engineering | Python Application Software** | Building Granger Tech | Dhaka, Bangladesh
 
+I build Python applications and AI-powered software for real business problems.
+
+## Work with me
+
+Need an AI chatbot, an automation tool or a business website? Message Granger Tech on Facebook.
+
 [![Facebook](https://img.shields.io/badge/Facebook-Granger_Tech-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/graingertech.bd)
 
-Granger Tech works on AI, software, websites and digital marketing. I focus on Python applications and AI-powered software for real business problems.
+## What Granger Tech does
 
-## What we do
-
-| Service | Focus |
+| Service | What you get |
 | --- | --- |
-| AI | Practical AI tools, chatbots, assistants and automation |
-| Software Development | Python, web, desktop and mobile tools built around real business needs |
+| AI | Chatbots, assistants and workflow automation |
+| Software Development | Python, web, desktop and mobile tools built around your business |
 | Website Development | Business and e-commerce websites |
 | Digital Marketing | Online presence and growth |
 
@@ -19,9 +23,9 @@ Granger Tech works on AI, software, websites and digital marketing. I focus on P
 
 | Area | Topics |
 | --- | --- |
-| AI Models | LLM, Generative AI, local and cloud models |
+| Models | LLM, Generative AI, local and cloud models |
 | Prompting | Prompt and context engineering, guardrails |
-| Knowledge Systems | Embeddings, vector database, RAG |
+| Knowledge Systems | Embeddings, vector databases, RAG |
 | Agents | AI agents, tool calling, MCP, workflow automation |
 | Multimodal | Vision and multimodal AI |
 
