@@ -6,7 +6,9 @@ I build Python applications and AI-powered software for real business problems.
 
 ## Work with me
 
-Need an AI chatbot, an automation tool or a business website? Message Granger Tech on Facebook.
+Need an AI chatbot, an automation tool or a business website? Message Granger Tech on WhatsApp or Facebook.
+
+**WhatsApp:** [+8801989266292](https://wa.me/8801989266292)
 
 [![Facebook](https://img.shields.io/badge/Facebook-Granger_Tech-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/graingertech.bd)
 
