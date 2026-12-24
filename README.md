@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Md Mahmudul Hassan
 
-<!--
-**mahmudul421-del/mahmudul421-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Building Granger Tech** | Dhaka, Bangladesh
 
-Here are some ideas to get you started:
+Granger Tech works on AI, software, websites and digital marketing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+
+**AI:** practical AI tools and automation
+
+**Software Development:** tools built around real business needs
+
+**Website Development:** business and e-commerce websites
+
+**Digital Marketing:** online presence and growth
+
+## Tools I work with
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white) ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat&logo=woocommerce&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
+
+## Currently learning
+
+Professional AI Engineering
+
+## Connect
+
+[Granger Tech on Facebook](https://www.facebook.com/graingertech.bd)
